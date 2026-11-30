@@ -132,6 +132,7 @@ DFHack을 쓰는 경우 `dfhooks.dll`은 DFHack의 파일이니 지우지 마세
 - **이름이 영어로 나오면 설정 창(`Ctrl+F1` 또는 `Ctrl+F6`)에서 `뜻풀이 이름을 한국어로`를 켜 주세요**. 꺼 두면 세계가 지은 이름은 영어 그대로 나옵니다
 - **검색 칸에서 게임이 멈추면** `dfkr-data\config.txt`의 `[HANGUL_SEARCH:YES]`를 `NO`로 바꿔 주세요 (다른 PC나 다른 입력기에서 날 수 있습니다)
 - 게임이 켜지자마자(5초쯤 안에) 꺼지면 다음 실행부터 영어로 뜹니다. `DFKR_Install.bat`을 한 번 더 실행하면 다시 켜집니다
+- 다른 한국어 패치와 같이 설치하면 두 패치가 같은 화면의 글을 같이 고쳐서 글자가 겹치거나 깨질 수 있습니다. 하나만 써 주세요 (같이 설치되어 있으면 타이틀 화면에 안내가 뜹니다. 이 패치를 빼려면 `DFKR_Uninstall.bat`)
 - 게임의 모드 목록에 `Korean Language Patch` 가 옛 판 번호로 한 줄 더 보이면 게임을 한 번 껐다 켜 주세요. 패치가 켜질 때 옛 판의 사본을 치웁니다 (다른 모드의 사본은 건드리지 않습니다. 끄려면 설정 창의 `옛 판 사본 치우기`)
 - 설치 파일 (msi)은 v0.23.0 이 마지막이고, 깔려 있는 설치 프로그램은 v0.24.0 까지만 받습니다: 창작마당이나 zip 으로 옮겨 주세요 (위 "창작마당 없이 설치하기")
 
@@ -226,8 +227,9 @@ v0.23.0 까지의 릴리즈에는 설치 프로그램 (`.msi`)과 그 프로그�
 - 번역은 AI의 도움을 받아 만들었고, 게임 화면을 보면서 고쳐 가는 중입니다. 아직 사람이 확인하지 못한 문장이 많습니다.
 - 라이선스
   - 코드: [MIT](LICENSE)
-  - 번역 데이터: [CC BY-NC 4.0](LICENSE-DATA.txt)
+  - 번역 데이터: [CC BY-NC-SA 4.0](LICENSE-DATA.txt). 1.0.1까지 배포된 판은 CC BY-NC 4.0 그대로, 1.0.2부터 CC BY-NC-SA 4.0
   - 글꼴 Galmuri: SIL OFL 1.1
+  - 그림은 위 라이선스의 범위 밖입니다. 창작마당 항목의 대표 그림 (`preview.png`), 창작마당 페이지의 소개 그림, 소개 카드 그림: © 2026 Kemmochi, All rights reserved (이 프로젝트가 만든 배치·글씨·로고·꾸밈에 한합니다). 화면 캡처 `docs/img/fort.png`·`docs/img/legends.png`·`docs/img/unit.png` 와 위 그림에 담긴 게임 화면의 권리는 Bay 12 Games 와 Kitfox Games 에 있고, 이 프로젝트는 그 부분에 권리를 주장하지 않습니다
   - 그 밖의 외부 저작물: [LICENSE-THIRD-PARTY.txt](LICENSE-THIRD-PARTY.txt)
 
 ## Thanks
