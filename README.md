@@ -214,6 +214,7 @@ v0.23.0 까지의 릴리즈에는 설치 프로그램 (`.msi`)과 그 프로그�
 ## 이 저장소에 있는 것
 
 - `docs/img/`: 화면 캡처
+- `docs/steam/`: 창작마당 설명에 넣는 그림
 - `docs/스레드지도.md`: 게임의 스레드가 서로 기다리는 때와, 패치가 창·SDL·입력기 함수를 어느 스레드에서 부르는지 적은 문서 (0.16.2의 검색 칸 멈춤에서 나온 규칙 여덟)
 - `RELEASE_NOTES.md`: 버전마다 바뀐 것
 
@@ -229,7 +230,7 @@ v0.23.0 까지의 릴리즈에는 설치 프로그램 (`.msi`)과 그 프로그�
   - 코드: [MIT](LICENSE)
   - 번역 데이터: [CC BY-NC-SA 4.0](LICENSE-DATA.txt). 1.0.1까지 배포된 판은 CC BY-NC 4.0 그대로, 1.0.2부터 CC BY-NC-SA 4.0
   - 글꼴 Galmuri: SIL OFL 1.1
-  - 그림은 위 라이선스의 범위 밖입니다. 창작마당 항목의 대표 그림 (`preview.png`), 창작마당 페이지의 소개 그림, 소개 카드 그림: © 2026 Kemmochi, All rights reserved (이 프로젝트가 만든 배치·글씨·로고·꾸밈에 한합니다). 화면 캡처 `docs/img/fort.png`·`docs/img/legends.png`·`docs/img/unit.png` 와 위 그림에 담긴 게임 화면의 권리는 Bay 12 Games 와 Kitfox Games 에 있고, 이 프로젝트는 그 부분에 권리를 주장하지 않습니다
+  - 그림은 위 라이선스의 범위 밖입니다. 창작마당 항목의 대표 그림 (`preview.png`), 창작마당 페이지의 소개 그림, 소개 카드 그림, 추천·즐겨찾기 그림 (`docs/steam/like_fav.gif`): © 2026 Kemmochi, All rights reserved (이 프로젝트가 만든 배치·글씨·로고·꾸밈에 한합니다). 화면 캡처 `docs/img/fort.png`·`docs/img/legends.png`·`docs/img/unit.png`, 창작마당 설명에 넣는 게임 화면 (`docs/steam/` 의 나머지 다섯)과 위 그림에 담긴 게임 화면의 권리는 Bay 12 Games 와 Kitfox Games 에 있고, 이 프로젝트는 그 부분에 권리를 주장하지 않습니다
   - 그 밖의 외부 저작물: [LICENSE-THIRD-PARTY.txt](LICENSE-THIRD-PARTY.txt)
 
 ## Thanks

@@ -29,8 +29,11 @@ SOFTWARE.
 Dwarf Fortress 의 저작권은 Bay 12 Games 에 있습니다. 이 프로젝트는 비공식 팬 번역입니다.
 
 그림 (위 라이선스의 범위 밖)
-- 창작마당 항목의 대표 그림 preview.png (움직이는 표지 그림), 창작마당 페이지에 올린 소개 그림, 소개 카드 그림:
+- 창작마당 항목의 대표 그림 preview.png (움직이는 표지 그림), 창작마당 페이지에 올린 소개 그림, 소개 카드 그림,
+  창작마당 설명에 넣는 추천·즐겨찾기 그림 docs/steam/like_fav.gif:
   © 2026 Kemmochi. All rights reserved (모든 권리 보유).
   이 프로젝트가 만든 배치, 글씨, 로고, 꾸밈에 한합니다. MIT 와 CC 라이선스는 이 그림들에 적용되지 않습니다.
-- 깃헙 저장소의 화면 캡처 docs/img/fort.png, docs/img/legends.png, docs/img/unit.png 와 위 그림에 담긴 게임 화면:
+- 깃헙 저장소의 화면 캡처 docs/img/fort.png, docs/img/legends.png, docs/img/unit.png,
+  창작마당 설명에 넣는 게임 화면 docs/steam/ctrl_f2.gif, docs/steam/chosung.gif, docs/steam/legends.gif,
+  docs/steam/fort.png, docs/steam/world.png 와 위 그림에 담긴 게임 화면:
   게임 화면의 권리는 Bay 12 Games 와 Kitfox Games 에 있습니다. 이 프로젝트는 그 부분에 권리를 주장하지 않습니다.
