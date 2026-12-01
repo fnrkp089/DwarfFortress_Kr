@@ -41,6 +41,7 @@ SOFTWARE.
 
 4. 모험 모드 글의 영어 원문 목록과 문장 틀 (참고. 번역문은 가져오지 않았습니다)
    MinidoracatDFLang    CC BY 4.0    영어 원문 목록·문장 틀 참고
+   (1.0.5 에서 요새 모드와 세계 만들기 글의 영어 원문 목록을 더 참고했습니다. 번역문은 이번에도 가져오지 않았습니다)
 
 5. 설치 프로그램에 같이 들어 있는 것 (게임에 넣는 파일에는 없습니다)
    Python 실행 환경 (runtime 폴더)   https://www.python.org   PSF License. 전문은 runtime/LICENSE.txt
