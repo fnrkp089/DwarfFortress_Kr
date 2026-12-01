@@ -1,4 +1,4 @@
-# Dwarf Fortress 한국어 패치
+# DFKr 드워프 포트리스 한국어 패치 (Dwarf Fortress Korean Patch)
 
 스팀판 Dwarf Fortress를 한국어로 플레이하는 **비공식** 한국어 패치입니다.
 요새 모드와 전설 모드의 거의 모든 화면을 한국어로 즐길 수 있습니다. 모험 모드는 일부만 옮겼습니다.
